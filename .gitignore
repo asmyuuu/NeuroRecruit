@@ -1,0 +1,41 @@
+# Secrets / env
+.env
+.env.*
+!.env.example
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# DB and uploads (runtime)
+*.db
+*.db-journal
+backend/uploads/
+
+# Node
+node_modules/
+dist/
+build/
+.vite/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# Throwaway smoke files
+_smoke_*.py
+_make_*.py
+*.tmp
+# Claude local settings
+.claude/settings.local.json
